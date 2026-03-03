@@ -17,7 +17,7 @@ langchain-huggingface
 langchain-openai
 langchain-community
 langsmith
-transformers==4.46.0
+transformers==4.53.0
 pandas
 nltk
 sentencepiece
